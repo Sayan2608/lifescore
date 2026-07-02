@@ -1,0 +1,48 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #070711;
+  color: #e0e0e0;
+  font-family: 'Courier New', monospace;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: #070711; }
+::-webkit-scrollbar-thumb { background: #1a1a2e; border-radius: 2px; }
+
+@media (max-width: 600px) {
+  .main-content { padding: 16px !important; }
+  .header { padding: 12px 16px !important; }
+  .arc-badge { display: none; }
+  .connect-btn { font-size: 10px !important; padding: 6px 12px !important; }
+  .stats-grid { gap: 8px !important; }
+  .card { padding: 16px !important; }
+  .share-buttons { flex-direction: column !important; }
+}
+
+@keyframes pulse {
+  0% { opacity: 0.6; }
+  50% { opacity: 1; }
+  100% { opacity: 0.6; }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+button {
+  transition: opacity 0.2s ease, transform 0.1s ease;
+}
+
+button:hover { opacity: 0.9; }
+button:active { transform: scale(0.98); }
+
+input::placeholder { color: #333; }
+input:focus { border-color: #00f5a044 !important; }
